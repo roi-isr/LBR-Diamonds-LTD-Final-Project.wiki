@@ -1,6 +1,6 @@
 | Feature              | Description                                                                            | Type       |
 |----------------------|----------------------------------------------------------------------------------------|------------|
-|Home PAge| the home page will include various picture of the most benefitial diamonds | Functional|
+|Home Page| the home page will include various picture of the most benefitial diamonds | Functional|
 | Data Base| All the data of the system will be stored on SQL database platform | Functional |
 |Admin log in page | The login page will contain ‘username’, ‘password’ and ‘login’ button - only for admin. | Functional |
 |Navbar| The control page contains a navbar which direct to each of the system's features | Functional |
