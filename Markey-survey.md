@@ -1,4 +1,4 @@
-| Program name | Description | Advantages | Disadvantages | Price |
+| Program name | Description | Advantages | Disadvantages - Our added value over them | Price |
 |--------------|-------------|------------|---------------|-------|
 | E-shop       |The company specializes in developing websites, templates and custom websites | The company has over 18 years of experience, has thousands of customers in Israel and around the world.  | The company charges thousands of shekels for each upgrade, for example a custom website will cost over 20K. |  8500₪- 15000₪ |
 |  WordPress  | At WordPress.com you can build a website that meets all your unique requirements. You can create a blog, a business website, a portfolio, an online store or anything that comes to mind. | Building a website is flexible for business needs. | The construction of the site is independent, a person who does not know who specializes in the platform may fail. | 1920₪ per year |
