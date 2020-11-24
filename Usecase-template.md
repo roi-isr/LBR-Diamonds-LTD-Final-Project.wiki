@@ -32,15 +32,15 @@
 
 ***
 
-| Schedule meeting||
+| Virtual store||
 |------|------------------------------------------------|
-|  **Name**|  schedule meeting|
-| **Brief Description**  | The user wants to schedule a meeting |
-| **Actors** |  Mentor |
+|  **Name**| Virtual store|
+| **Brief Description**  | The virtual store page, allows you to view items, search and filter for relevant intems. |
+| **Actors** |  Customer|
 | **Pre-conditions** |   User logged in first and passed verification |
-| **Basic Flow** | (1) The user chooses an option on the meeting scheduling button.<br>(2) The user selects a date from the calendar where he wants to make a meeting.<br>(3) The user selects the desired hour for the meeting from the schedule <br>(4) The user enters the username with which they want to make an appointment.<br>(5) The user enters a description for the meeting<br>(6) The meeting is stored in the database, and an invitation is sent to both parties.|
-| **Exception Flows**| (1) The user enters a date that has already passed, the system will refuse to save the meeting and a message will be displayed to the user <br>(2)The system will suggest that the user begin the process of adding a meeting from the beginning.|
-| **Post-conditions**  | (1) The meeting was set successfully<br>(2) the database was updated and the invitation passed to both parties.<br> The user sees the nature of the meeting.<br>(3)The user sees a table of appointments according to the date range he entered.<br>(4)The report will be provided in Excel Microsoft file.|
+| **Basic Flow** | (1) The user enters the virtual store.<br>(2) Selected packages and diamonds are presented to the user.<br>(3) The user can search for a desired item or group of items that meets the advanced search, or filter the item by some categorical selection. <br>(4) For each product, the user will receive the extended product items, and suggestions for similar packages in stock.|
+| **Exception Flows**| (1) Search engine didn't find the relevant item, and asks the user to try again|
+| **Post-conditions**  | (1) The user is in the virtual store, all the items in the store are displayed to him. The user can search for a particular item and even get sorted results in ascending order.|
 
 
 ***
