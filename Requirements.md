@@ -5,9 +5,9 @@
 |Admin log in page| The login page will contain ‘username’, ‘password’ and ‘login’ button - only for admin. | Functional |
 |Navbar| The control page contains a navbar which direct to each of the system's features | Functional |
 |Support| The system will support the 3 most used browsers - Google Chrome, Mozilla Firefox and Microsoft Edge | Functional |
-|Indexing| The system will include a search engine either in the store and in admin inventory managment. The search feature will include some advanced features such as searching by the diamonds' attributes, and the system will allow sorting of the objects according to different parameters (to be determined in advance)..|functional|
-|Admin report| The system will issue shopping info as well as sells and profit as reports by the end of each quarter of the year. |functional|
-|Improve benefits | The system will run smart algorithms each constant period of time and will try to predict what is the optimal price for each diamond for optimal future benefit, and who is the best potential mediator of a specific diamond | functional|
+|Indexing| The system will include a search engine either in the store and in admin inventory managment. The search feature will include some advanced features such as searching by the diamonds' attributes, and the system will allow sorting of the objects according to different parameters (to be determined in advance).|Functional|
+|Admin report| The system will issue shopping info as well as sells and profit as reports by the end of each quarter of the year. |Functional|
+|Improve benefits | The system will run smart algorithms each constant period of time and will try to predict what is the optimal price for each diamond for optimal future benefit, and who is the best potential mediator of a specific diamond |Functional|
 | Admin control page | Admin has permissions for adding, editing and deleting data about their stock |Functional|
 | Stock in delivery | Stock that currently in delivery will appear in the store as marketing soon |Functional|
 | Availability |  The website will be available 24/7. | Non-Functional	|
