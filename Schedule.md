@@ -4,3 +4,4 @@
 | 23/10/2020 | Opened a Github repository and a Wiki page. |
 | 1/11/2020 | Introductory meeting with the customer and understanding of his requirements. |
 | 3/11/2020 |  Second meeting with our project moderator Mrs. Michal Goldstein. We discussed about the preliminary characterization of the project. |
+| 12/11/2020 |  Building the system's usecases and architecture. |
