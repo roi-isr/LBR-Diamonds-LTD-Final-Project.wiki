@@ -12,4 +12,4 @@
 | Stock in delivery | Stock that currently in delivery will appear in the store as marketing soon |Functional|
 | Availability |  The website will be available 24/7. | Non-Functional	|
 | User Interface| The user can navigate to all pages from the navbar in one click  | Non-Functional|
-|security| The system will be secure by HTTPS. The backend platform that will be hosted in heroku will secure and will support encyption. |Non-functional|
+|security| The system will be secure by HTTPS. The backend platform that will be hosted in heroku will be secure and will support encyption. |Non-Functional|
