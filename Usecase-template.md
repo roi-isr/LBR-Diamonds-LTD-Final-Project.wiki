@@ -10,8 +10,8 @@
 
 |Login ||
 |------|------------------------------------------------|
-|  **Name**| Login control page|
-| **Brief Description**  | User Login to the system |
+|  **Name**| Login page|
+| **Brief Description**  | Admin authentication for Logging in to the system |
 | **Actors** |  Admin |
 | **Pre-conditions** |  The admin already has a user name and password for the system, the user is on the login page |
 | **Basic Flow** |  (1) Admin connects to the home page and click on admin login button<br>(2) System displays two inputs for user name and password, checkbox for 'admin connection', and 'restore password' button<br>(3) Admin insert his right detail and press the 'login' button. <br>(4) The system verifies the username and password.<br>(5) The system loads the relevant information for the adminfrom the database and opens the appropraite permission for the admin to add and view website's content.  <br>(6) The user is transferred to the system's admin page. |
