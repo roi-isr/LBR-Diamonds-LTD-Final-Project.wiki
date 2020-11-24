@@ -1,4 +1,4 @@
-The team member of this final project are:
+The team members of this final project are:
 
 * Daniel Yedid, email: dyedid08@gmail.com
 * Roi Israeli, email roiisra4@gmail.com
