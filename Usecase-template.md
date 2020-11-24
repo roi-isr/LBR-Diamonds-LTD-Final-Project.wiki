@@ -12,23 +12,23 @@
 |------|------------------------------------------------|
 |  **Name**| Login control page|
 | **Brief Description**  | User Login to the system |
-| **Actors** |  Student, Mentor, Admin |
-| **Pre-conditions** |  The user already has a user name and password for the system, the user is on the login page |
-| **Basic Flow** |  (1) Client initiates this use case by selecting 'private area' on the Home website<br>(2) System displays two inputs for user name and password, checkbox for 'admin connection', and 'Login' button<br>(3) Client insert his right detail and press the 'login' button. <br>(4) The system verifies the username and password.<br>(5) The system loads the relevant information for the client from the database.  <br>(6) The user is transferred to the system's home page. |
-| **Exception Flows**|(1) Client insert false detail and press the 'login' button.<br>(2) The system will display an error message on the screen asking the user to retry with the correct details   |
-| **Post-conditions**  |  The user enters the system, all relevant information is uploaded from the database. |
+| **Actors** |  Admin |
+| **Pre-conditions** |  The admin already has a user name and password for the system, the user is on the login page |
+| **Basic Flow** |  (1) Admin connects to the home page and click on admin login button<br>(2) System displays two inputs for user name and password, checkbox for 'admin connection', and 'restore password' button<br>(3) Admin insert his right detail and press the 'login' button. <br>(4) The system verifies the username and password.<br>(5) The system loads the relevant information for the adminfrom the database and opens the appropraite permission for the admin to add and view website's content.  <br>(6) The user is transferred to the system's admin page. |
+| **Exception Flows**|(1) Admin insert false detail and press the 'login' button.<br>(2) The system will display an error message on the screen asking the user to retry with the correct details   |
+| **Post-conditions**  |  The admin enters the system, all relevant information is uploaded from the database. |
 
 ***
 
-| Wall||
+| Home page||
 |------|------------------------------------------------|
-|  **Name**| Private wall page|
-| **Brief Description**  | The user views the content and posts content on the wall. |
-| **Actors** |  Student, Mentor |
-| **Pre-conditions** |  The user has already logged into the system, the system has loaded the data to the wall |
-| **Basic Flow** |  (1)	Client initiates this use case by selecting ' wall ' on the navbar<br>(2) System displays textbox input for writing a message and adding an image<br>(3) System displays the 5 latest posts And a button to view 5 more posts<br>(4) The user writes a message using the keyboard and publishes it by clicking the "Publish" button<br>(5)	The post will be displayed on the page along with date and time<br>(6)	The system saves the post on the database|
+|  **Name**| Home page|
+| **Brief Description**  | The landing page is the page that opens when you enter our site. |
+| **Actors** |  Admin, customer |
+| **Pre-conditions** |  The user enters the site, the home page opens, or the user is on the site and wants to return to the home page. |
+| **Basic Flow** |  (1)	The promotions are displayed in the store, and a button that navigates to the page to the store.<br>(2) Alternating images of diamonds are displayed on the home page.<br>(3) A navigation bar that will allow you to switch between the website pages, the home page, the store, about the company and more.|
 | **Exception Flows**| -  |
-| **Post-conditions**  |  he user has posted his post and now his post is displayed on the wall.|
+| **Post-conditions**  |  The user is on the home page, which means that the home page retrieved from the server is displayed to the user.|
 
 ***
 
