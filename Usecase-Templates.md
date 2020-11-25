@@ -8,7 +8,7 @@
 ***
 
 
-|Login ||
+| Login ||
 |------|------------------------------------------------|
 |  **Name**| Login page|
 | **Brief Description**  | Admin authentication for Logging in to the system |
@@ -20,9 +20,9 @@
 
 ***
 
-| Home page||
+| Home Page||
 |------|------------------------------------------------|
-|  **Name**| Home page|
+|  **Name**| Home Page|
 | **Brief Description**  | The landing page is the page that opens when you enter our site. |
 | **Actors** |  Admin, customer |
 | **Pre-conditions** |  The user enters the site, the home page opens, or the user is on the site and wants to return to the home page. |
@@ -32,9 +32,9 @@
 
 ***
 
-| Virtual store||
+| Virtual Store||
 |------|------------------------------------------------|
-|  **Name**| Virtual store|
+|  **Name**| Virtual Store|
 | **Brief Description**  | The virtual store page, allows you to view items, search and filter for relevant intems. |
 | **Actors** |  Customer|
 | **Pre-conditions** |   User logged in first and passed verification |
@@ -44,9 +44,9 @@
 
 ***
 
-|About us||
+|About Us||
 |------|------------------------------------------------|
-|  **Name**|About us|
+|  **Name**|About Us|
 | **Brief Description**  |  A screen about the company, years of experience and a summary of company workers in Israel and around the world. |
 | **Actors** |  Customer|
 | **Pre-conditions** |  The user clicks on the About page, via the navigation bar on the home page. |
@@ -56,9 +56,9 @@
 
 ***
 
-| Admin screen ||
+| Admin Screen ||
 |------|------------------------------------------------|
-|  **Name**| Admin screen |
+|  **Name**| Admin Screen |
 | **Brief Description**  | Allows the administrator to manage website from the logistic side as well as from the marketing side. |
 | **Actors** |  Admin|
 | **Pre-conditions** | The user has an administrator permission in the system and has logged in to the system as an admin. |
