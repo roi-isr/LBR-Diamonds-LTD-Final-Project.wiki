@@ -61,7 +61,7 @@
 |  **Name**| Admin screen |
 | **Brief Description**  | Allows the administrator to manage website from the logistic side as well as from the marketing side. |
 | **Actors** |  Admin|
-| **Pre-conditions** |  The user has an administrator permission in the system and has logged in to the system as an admin. |
+| **Pre-conditions** | The user has an administrator permission in the system and has logged in to the system as an admin. |
 | **Basic Flow** |(1) The system identifies the specific admin and pulls the relevant data from DB.<br>(2) Admin has to choose between some options available: To edit stock and delivery imforamtion (add, change information like password or remove), and show reports and data.|
-| **Exception Flows**| <br>(1) Admin must enter the correct data type information (for example, he cannot enter a name in a date field). If so, the system shows an error message.<br>(2) The admin must save the information before closing the window|
+| **Exception Flows**|(1) Admin must enter the correct data type information (for example, he cannot enter a name in a date field). If so, the system shows an error message.<br>(2) The admin must save the information before closing the window|
 | **Post-conditions**  |Relevant data is saved on the database and an appropriate message is shown for the admin. System route Admin back to the admin selection menu.|
