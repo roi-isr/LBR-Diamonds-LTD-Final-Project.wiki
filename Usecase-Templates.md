@@ -8,9 +8,9 @@
 ***
 
 
-| Login ||
+| Login Page ||
 |------|------------------------------------------------|
-|  **Name**| Login page|
+|  **Name**| Login Page|
 | **Brief Description**  | Admin authentication for Logging into the system |
 | **Actors** |  Admin |
 | **Pre-conditions** |  The admin already has a user name and password for the system, the user is on the login page |
