@@ -6,6 +6,5 @@
 | 3/11/2020 |  Second meeting with our project moderator Mrs. Michal Goldstein. We discussed the preliminary characterization of the project. |
 | 13/11/2020 |  Building the system's use-cases and architecture, as well as a summary of initial customer requirements. |
 | 25/11/2020 | Beginning of building a prototype and initial structure of the platform. |
-| 27/11/2020 | Third meeting with Mrs. Michal Goldstein (our moderator).
-The perpose of the meeting was to confirm the propriety of our project's offer report and to discuss about building an high quality and appropriate prototype. |
+| 27/11/2020 | Third meeting with Mrs. Michal Goldstein (our moderator). The perpose of the meeting was to confirm the propriety of our project's offer report and to discuss about building an high quality and appropriate prototype. |
 
