@@ -7,4 +7,6 @@
 | 13/11/2020 | We started building the system's use-cases and architecture, as well as a summary of initial customer requirements. |
 | 25/11/2020 | Beginning of building a initial prototype and structure of the platform. |
 | 27/11/2020 | Third meeting with Mrs. Michal Goldstein (our moderator). <br>The perpose of the meeting was to confirm the propriety of our project's offer report and to discuss about building an high quality and appropriate prototype. |
+| 16/12/2020 | Connected the app to Heroku server and to its add-on service - PostgreSQL (our chosen database). |
+| 28/12/2020 | Implemented authentication with Flask-JWT framework. |
 
