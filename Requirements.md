@@ -2,7 +2,7 @@
 |----------------------|----------------------------------------------------------------------------------------|------------|
 |Home Page| The home page will include a various picture of the most valuable diamonds | Functional|
 |Database| All the data of the system will be stored on SQL database platform (PostgreSQL) | Functional |
-|Admin login page| The login page will contain the ‘username’, ‘password’, and ‘login’ button - for admins only. | Functional |
+|Admin login page| The login page will contain the ‘username’, ‘password’, and ‘login’ button - for admins only (admin authentication). | Functional |
 |Navbar| The control page contains a navbar which directs to each of the system's features | Functional |
 |Support| The system will support at least the 3 most used browsers - Google Chrome, Mozilla Firefox, and Microsoft Edge | Functional |
 |Indexing| The system will include a search engine either in the store and in admin inventory management. The search feature will include some advanced features such as searching by the diamonds' attributes, and the system will allow the sorting of the objects according to different parameters (to be determined in advance).|Functional|
