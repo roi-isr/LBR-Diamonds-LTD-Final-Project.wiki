@@ -26,7 +26,7 @@
 | **Brief Description**  | The landing page is the page that opens when you enter our site. |
 | **Actors** |  Admin, customer |
 | **Pre-conditions** |  The user enters the site, the home page opens, or the user is on the site and wants to return to the home page. |
-| **Basic Flow** |  (1)	The promotions are displayed in the store, and a button that navigates to the page to the store.<br>(2) Alternating images of diamonds are displayed on the home page.<br>(3) A navigation bar that will allow you to switch between the website pages, the home page, the store, about the company, and more.|
+| **Basic Flow** |  (1)	The promotions are displayed in the store, and a button that navigates to the page to the store.<br>(2) Alternating images of diamonds are displayed on the home page.<br>(3) A navigation bar that will allow you to switch between the website pages, the home page, the store, about the company page, and more.|
 | **Exception Flows**| - |
 | **Post-conditions**  |  The user is on the home page, which means that the home page retrieved from the server is displayed to the user.|
 
