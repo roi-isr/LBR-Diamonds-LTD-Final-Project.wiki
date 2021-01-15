@@ -9,5 +9,5 @@
 | 27/11/2020 | Third meeting with Mrs. Michal Goldstein (our moderator). <br>The purpose of the meeting was to confirm the propriety of our project's offer report and to discuss building a high quality and appropriate prototype. |
 | 16/12/2020 | Connected the app to the Heroku server and its add-on service - PostgreSQL (our chosen database). |
 | 28/12/2020 | Implemented authentication with Flask-JWT framework. |
-| 12/1/2020 | Fourth meeting with Mrs. Michal Goldstein (our moderator). <br>The purpose of the meeting was to show Michal our progress and to discuss the Alfa report |
+| 12/1/2020 | Fourth meeting with Mrs. Michal Goldstein (our moderator). <br>The purpose of the meeting was to show Michal our progress and to discuss the Alpha report |
 
