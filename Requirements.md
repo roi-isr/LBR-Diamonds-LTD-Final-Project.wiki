@@ -13,5 +13,6 @@
 | User Interface| The user can navigate to all pages from the navbar in one click.  | Functional|
 | Availability |  The website will be available 24/7. | Non-Functional	|
 | Latency |  The server will have as low latency as possible in data processing and retrieval. | Non-Functional	|
-| Security | The system will be secure by HTTPS. The backend platform that will be hosted in Heroku will be secure and will support encryption. |Non-Functional|
-| Mobile Compatibility | The app will be compatible with all kind of mobile devices |Non-Functional|
+| Security | The system will be secure and protect by HTTPS protocol. The backend platform that will be hosted in Heroku - a secured hosting service, which also supports encryption. |Non-Functional|
+| Mobile Compatibility | The app will be compatible with all kinds of mobile devices |Non-Functional|
+| Simultaneous Connections | The database will support up to 20 simultaneous connections (using the free version of Heroku) |Non-Functional|
