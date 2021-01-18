@@ -4,7 +4,7 @@
 | 23/10/2020 | Opened a Github repository and a Wiki page. |
 | 1/11/2020 | An introductory meeting with the customer and understanding of his requirements. |
 | 3/11/2020 | Second meeting with our project moderator Mrs. Michal Goldstein.<br>We discussed the preliminary characterization of the project. |
-| 13/11/2020 | Started building the system's use-cases and architecture, as well as a summary of initial customer requirements. |
+| 13/11/2020 | Started building the system's use-cases and architecture, as well as summarizing the initial customer requirements. |
 | 25/11/2020 | Started building an initial prototype and structure of the platform (the start of frontend development). |
 | 27/11/2020 | Third meeting with Mrs. Michal Goldstein (our moderator).<br>Confirmed with Michal the propriety of our project's offer report and discussed building a good project prototype. |
 | 5/12/2020 | Worked on our frontend template. |
