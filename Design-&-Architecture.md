@@ -8,3 +8,4 @@
 ![UML_Admins](https://user-images.githubusercontent.com/64132493/105500379-81290e00-5ccb-11eb-8f6e-8f1b39cfeb12.JPG)
 
 # 4. UML Diagram - Customers
+![UML_Customers](https://user-images.githubusercontent.com/64132493/105500598-c4837c80-5ccb-11eb-9d30-9afe71d7af38.JPG)
