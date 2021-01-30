@@ -14,4 +14,5 @@
 | 28/12/2020 | Implemented authentication with Flask-JWT Python's library. |
 | 5/1/2021 | Got data from our customer and work on ERD (Entities Relational Diagram) for our database. |
 | 12/1/2020 | Fourth meeting with Mrs. Michal Goldstein (our moderator).<br>We showed Michal our current progress and to discuss the Alpha Report |
+| 21/1/2020 | Finished making the Alpha Report and got Michal's confirmation for submittion|
 
