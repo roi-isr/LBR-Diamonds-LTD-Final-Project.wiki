@@ -17,5 +17,5 @@
 | 21/1/2020 | Finished making the Alpha Report and got Michal's confirmation for submission. |
 | 30/1/2020 - 1/3/2021 | Built and connecting the remaining DB tables to backend + build some ML models to predict a diamond price (backend). |
 | 10/3/2020 | 5th meeting with Michal Goldstein. |
-| 15/1/2020 | Started working on the virtual store and added update feature to admin zone. |
+| 15/3/2020 | Started working on the virtual store and added update feature to admin zone. |
 
