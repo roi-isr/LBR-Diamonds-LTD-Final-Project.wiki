@@ -13,9 +13,15 @@
 | 18/12/2020 | An attempt to schedule a fourth meeting with Michal, but due to the busy schedule in work and in studies of the 2 students, in addition to the fact that Michal is only available on certain days, we postponed the meeting to another date. |
 | 28/12/2020 | Implemented authentication with Flask-JWT Python's library. |
 | 5/1/2021 | Got data from our customer and work on ERD (Entities Relational Diagram) for our database. |
-| 12/1/2020 | Fourth meeting with Mrs. Michal Goldstein (our moderator).<br>We showed Michal our current progress and discuss the Alpha Report. |
-| 21/1/2020 | Finished making the Alpha Report and got Michal's confirmation for submission. |
-| 30/1/2020 - 1/3/2021 | Built and connecting the remaining DB tables to backend + build some ML models to predict a diamond price (backend). |
-| 10/3/2020 | 5th meeting with Michal Goldstein. |
-| 15/3/2020 | Started working on the virtual store and added update feature to admin zone. |
+| 12/1/2021 | Fourth meeting with Mrs. Michal Goldstein (our moderator).<br>We showed Michal our current progress and discuss the Alpha Report. |
+| 21/1/2021 | Finished making the Alpha Report and got Michal's confirmation for submission. |
+| 30/1/2021 - 1/3/2021 | Built and connecting the remaining DB tables to backend + build some ML models to predict a diamond price (backend). |
+| 10/3/2021 | 5th meeting with Michal Goldstein. |
+| 15/3/2021 | Started working on the virtual store and added update feature to admin zone. |
+| 27/3/2021 - 3/4/21 | Started working on machine learning models for predicting diamond price  |
+| ~ 10/4/2021 | 6th meeting with Michal Goldstein. |
+| 17/4/2021 | Gave the platform to the use of our customer to get some feedback |
+| 27/4/2021 | Started working on the admin workflow |
+| 5/5/2021 | Worked on the design of our platform |
+| 13/5/2021 | 7th meeting with Michal Goldstein. |
 
