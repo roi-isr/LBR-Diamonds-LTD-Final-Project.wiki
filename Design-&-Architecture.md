@@ -8,5 +8,5 @@
 ![UML_Admin_new](https://user-images.githubusercontent.com/64132493/121707188-feb8b380-cade-11eb-9307-726ff4cd8025.JPG)
 
 # 4. UML Diagram - Customers
-![UML_Customers_new](https://user-images.githubusercontent.com/64132493/121705980-dc726600-cadd-11eb-885b-0c24d888ec1b.JPG)
+![UML_Customers_new](https://user-images.githubusercontent.com/64132493/121707474-44757c00-cadf-11eb-9a8a-de2702667660.JPG)
 
