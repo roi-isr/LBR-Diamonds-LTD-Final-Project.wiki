@@ -5,7 +5,7 @@
 ![ER-Diagram](https://user-images.githubusercontent.com/64132493/104837386-c78dff80-58bc-11eb-84bf-47eccdd76150.JPG)
 
 # 3. UML Diagram - Admins
-![UML_Admins](https://user-images.githubusercontent.com/64132493/105500379-81290e00-5ccb-11eb-8f6e-8f1b39cfeb12.JPG)
+![UML_Admin_new](https://user-images.githubusercontent.com/64132493/121705751-a46b2300-cadd-11eb-94d7-52ef3b7371c0.JPG)
 
 # 4. UML Diagram - Customers
 ![UML_Customers](https://user-images.githubusercontent.com/64132493/105500598-c4837c80-5ccb-11eb-9d30-9afe71d7af38.JPG)
