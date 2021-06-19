@@ -24,7 +24,7 @@
 | 27/4/2021 | Started working on the admin workflow |
 | 5/5/2021 | Worked on the design of our platform |
 | 13/5/2021 | 7th meeting with Michal Goldstein. |
-| 20/5/2021 | Work on the new user requirements. |
+| 20/5/2021 | Worked on the new user requirements. |
 | 25/5/2021 | A small improvement on ML models and predictions. |
 | 11/6/2021 | Fix some bugs. |
 | 14/6/2021 | 8th meeting with Michal Goldstein. |
