@@ -8,7 +8,7 @@
 | 25/11/2020 | Started building an initial prototype and structure of the platform (the start of frontend development). |
 | 27/11/2020 | Third meeting with Mrs. Michal Goldstein (our moderator).<br>Confirmed with Michal the propriety of our project's offer report and discussed building a good project prototype. |
 | 5/12/2020 | Worked on our frontend template. |
-| 11/12/2020 | Opened a Flask (Python) application, created an API endpoint on localhost, and checked the results on Postman. |
+| 11/12/2020 | Opened a Flask (Python) application, created an API endpoint on localhost and checked the results on Postman. |
 | 16/12/2020 | Connected the app to the Heroku server and to its add-on database - PostgreSQL (our chosen database) (the start of backend development). |
 | 18/12/2020 | An attempt to schedule a fourth meeting with Michal, but due to the busy schedule in work and in studies of the 2 students, in addition to the fact that Michal is only available on certain days, we postponed the meeting to another date. |
 | 28/12/2020 | Implemented authentication with Flask-JWT Python's library. |
@@ -24,4 +24,8 @@
 | 27/4/2021 | Started working on the admin workflow |
 | 5/5/2021 | Worked on the design of our platform |
 | 13/5/2021 | 7th meeting with Michal Goldstein. |
-
+| 20/5/2021 | Work on the new user requirements. |
+| 25/5/2021 | A small improvement on ML models and predictions. |
+| 11/6/2021 | Fix some bugs. |
+| 14/6/2021 | 8th meeting with Michal Goldstein. |
+| 19/6/2021 | Started writing 3 UI tests. |
