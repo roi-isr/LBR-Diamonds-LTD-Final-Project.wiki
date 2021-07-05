@@ -29,3 +29,5 @@
 | 11/6/2021 | Fix some bugs. |
 | 14/6/2021 | 8th meeting with Michal Goldstein. |
 | 19/6/2021 | Started writing 3 UI tests. |
+| 22/6/2021 | Started working on the final report. |
+| 6/7/2021 | Finished and submitted the project's final report. |
