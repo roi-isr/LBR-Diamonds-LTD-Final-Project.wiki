@@ -1,5 +1,5 @@
 # 1. System Architecture Diagram
-![Architecture Design- FP-page-001](https://user-images.githubusercontent.com/64132493/104916769-2e81e600-599b-11eb-9a9b-d61b2e5e5745.jpg)
+![Architecture Design- FP-page-001](https://user-images.githubusercontent.com/64132493/126050240-cd8b8b3c-c262-4140-a284-bdb1ffc5617f.jpg)
 
 # 2. Entity-Relationship Diagram (ERD)
 ![ER-Diagram_new2](https://user-images.githubusercontent.com/64132493/124506602-ac646d00-ddd4-11eb-8341-be37ab258d97.JPG)
