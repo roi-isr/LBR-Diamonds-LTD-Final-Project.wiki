@@ -31,3 +31,4 @@
 | 19/6/2021 | Started writing 3 UI tests. |
 | 22/6/2021 | Started working on the final report. |
 | 6/7/2021 | Finished and submitted the project's final report. |
+| 21/7/2021 | Final project presentation. |
