@@ -18,7 +18,7 @@
 | 30/1/2021 - 1/3/2021 | Built and connecting the remaining DB tables to backend + build some ML models to predict a diamond price (backend). |
 | 10/3/2021 | 5th meeting with Michal Goldstein. |
 | 15/3/2021 | Started working on the virtual store and added update feature to admin zone. |
-| 27/3/2021 - 3/4/21 | Started working on machine learning models for predicting diamond price  |
+| 27/3/2021 - 3/4/2021 | Started working on machine learning models for predicting diamond price  |
 | ~ 10/4/2021 | 6th meeting with Michal Goldstein. |
 | 17/4/2021 | Gave the platform to the use of our customer to get some feedback |
 | 27/4/2021 | Started working on the admin workflow |
